@@ -1,0 +1,1 @@
+This wiki page will provide you instructions to configure the jobs and procedures the jobs invoke to capture diagnostics information into the diagnostics store.
